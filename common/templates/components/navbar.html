@@ -1,0 +1,57 @@
+            <nav class="top-navbar">
+                <div class="navbar-content">
+                    <div class="navbar-left">
+                        <button class="mobile-menu-btn" onclick="openMobileSidebar()">
+                            <i class="bi bi-list"></i>
+                        </button>
+                        
+                        <ul class="navbar-breadcrumb">
+                            <li class="breadcrumb-item">
+                                <i class="bi bi-house-door"></i>
+                                <span>Home</span>
+                            </li>
+                            <li class="breadcrumb-separator">
+                                <i class="bi bi-chevron-right"></i>
+                            </li>
+                            <li class="breadcrumb-item active">
+                                <span>Dashboard</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="navbar-center">
+                        <div class="search-container">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search anything..." id="searchInput">
+                            <span class="search-shortcut">⌘K</span>
+                        </div>
+                    </div>
+
+                    <div class="navbar-right">
+                        <button class="nav-action" title="Notifications">
+                            <i class="bi bi-bell"></i>
+                            <span class="notification-badge"></span>
+                        </button>
+
+                        <button class="nav-action" title="Messages">
+                            <i class="bi bi-envelope"></i>
+                        </button>
+
+                        <button class="nav-action" title="Settings">
+                            <i class="bi bi-gear"></i>
+                        </button>
+
+                        <button class="nav-action theme-toggle" onclick="toggleTheme()" title="Toggle Theme">
+                            <i class="bi bi-sun-fill" id="themeIcon"></i>
+                        </button>
+
+                        <div class="user-profile-nav">
+                            <div class="user-info-nav">
+                                <p class="user-name-nav">Taras Migulko</p>
+                                <p class="user-role-nav">Designer</p>
+                            </div>
+                            <div class="user-avatar-nav">T</div>
+                        </div>
+                    </div>
+                </div>
+            </nav>

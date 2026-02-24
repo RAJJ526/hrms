@@ -1,0 +1,146 @@
+        <!-- Mobile Overlay -->
+
+      <div class="sidebar-wrapper" id="sidebarWrapper">
+            <div class="sidebar sidebar-collapsed" id="collapsedSidebar">
+                <div class="sidebar-icon"></div>
+                <div class="user-avatar-small">T</div>
+                
+                <div class="nav-icon-item active" data-item="Dashboard">
+                    <i class="bi bi-house-door"></i>
+                    <div class="nav-tooltip">Dashboard</div>
+                </div>
+                <div class="nav-icon-item" data-item="Reports">
+                    <i class="bi bi-file-text"></i>
+                    <div class="nav-tooltip">Reports</div>
+                </div>
+                <div class="nav-icon-item" data-item="Business">
+                    <i class="bi bi-briefcase"></i>
+                    <div class="nav-tooltip">Business</div>
+                </div>
+                <div class="nav-icon-item" data-item="Members">
+                    <i class="bi bi-people"></i>
+                    <div class="nav-tooltip">Members</div>
+                </div>
+                <div class="nav-icon-item" data-item="Offer">
+                    <i class="bi bi-gift"></i>
+                    <div class="nav-tooltip">Offer</div>
+                </div>
+                <div class="nav-icon-item" data-item="Notifications">
+                    <i class="bi bi-bell"></i>
+                    <div class="nav-tooltip">Notifications</div>
+                </div>
+                <div class="nav-icon-item" data-item="Membership">
+                    <i class="bi bi-credit-card"></i>
+                    <div class="nav-tooltip">Membership</div>
+                </div>
+                <div class="nav-icon-item" data-item="Suspensions">
+                    <i class="bi bi-shield"></i>
+                    <div class="nav-tooltip">Suspensions</div>
+                </div>
+            </div>
+
+            <div class="sidebar sidebar-expanded" id="expandedSidebar" style="display: none;">
+                <div class="sidebar-header">
+                    <div class="sidebar-logo">
+                        <div class="sidebar-logo-icon"></div>
+                        <h4 class="sidebar-title">HRMS</h4>
+                    </div>
+                    <button class="close-btn" onclick="closeMobileSidebar()">
+                        <i class="bi bi-x"></i>
+                    </button>
+                </div>
+
+                <div class="user-profile-sidebar">
+                    <div class="user-info-sidebar">
+                        <div class="user-avatar">T</div>
+                        <div class="user-details">
+                            <p class="user-name">Taras Migulko</p>
+                            <p class="user-role">Designer</p>
+                        </div>
+                        <button class="dropdown-toggle-btn">
+                            <i class="bi bi-chevron-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <nav>
+                    <div class="nav-section">
+                        <div class="nav-section-title">Analytics</div>
+                        <div class="nav-items">
+                            <a href="#" class="nav-item active" data-item="Dashboard">
+                                <div class="nav-item-icon gradient-1">
+                                    <i class="bi bi-house-door"></i>
+                                </div>
+                                <span class="nav-item-text">Dashboard</span>
+                                <div class="nav-item-indicator gradient-1"></div>
+                            </a>
+                            <a href="#" class="nav-item" data-item="Reports">
+                                <div class="nav-item-icon gradient-2">
+                                    <i class="bi bi-file-text"></i>
+                                </div>
+                                <span class="nav-item-text">Reports</span>
+                                <div class="nav-item-indicator gradient-2"></div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nav-section">
+                        <div class="nav-section-title">Application</div>
+                        <div class="nav-items">
+                            <a href="#" class="nav-item" data-item="Business">
+                                <div class="nav-item-icon gradient-3">
+                                    <i class="bi bi-briefcase"></i>
+                                </div>
+                                <span class="nav-item-text">Business</span>
+                                <div class="nav-item-indicator gradient-3"></div>
+                            </a>
+                            <a href="#" class="nav-item" data-item="Members">
+                                <div class="nav-item-icon gradient-4">
+                                    <i class="bi bi-people"></i>
+                                </div>
+                                <span class="nav-item-text">Members</span>
+                                <div class="nav-item-indicator gradient-4"></div>
+                            </a>
+                            <a href="#" class="nav-item" data-item="Offer">
+                                <div class="nav-item-icon gradient-5">
+                                    <i class="bi bi-gift"></i>
+                                </div>
+                                <span class="nav-item-text">Offer</span>
+                                <div class="nav-item-indicator gradient-5"></div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="nav-section">
+                        <div class="nav-section-title">Others</div>
+                        <div class="nav-items">
+                            <a href="#" class="nav-item" data-item="Notifications">
+                                <div class="nav-item-icon gradient-6">
+                                    <i class="bi bi-bell"></i>
+                                </div>
+                                <span class="nav-item-text">Notifications</span>
+                                <div class="nav-item-indicator gradient-6"></div>
+                            </a>
+                            <a href="#" class="nav-item" data-item="Membership">
+                                <div class="nav-item-icon gradient-7">
+                                    <i class="bi bi-credit-card"></i>
+                                </div>
+                                <span class="nav-item-text">Membership</span>
+                                <div class="nav-item-indicator gradient-7"></div>
+                            </a>
+                            <a href="#" class="nav-item" data-item="Suspensions">
+                                <div class="nav-item-icon gradient-8">
+                                    <i class="bi bi-shield"></i>
+                                </div>
+                                <span class="nav-item-text">Suspensions</span>
+                                <div class="nav-item-indicator gradient-8"></div>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="toggle-sidebar-btn" id="toggleBtn" onclick="toggleSidebar()">
+                <i class="bi bi-chevron-left"></i>
+            </div>
+        </div>

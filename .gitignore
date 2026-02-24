@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Django Stuff
+*.log
+staticfiles/
+media/
+db.sqlite3
+
+# VSCode
+.vscode/
+
+# OS Files
+.DS_Store
+
+# Ignore migrations for common and accounts apps (except __init__.py)
+common/migrations/*
+!common/migrations/__init__.py
+
+accounts/migrations/*
+!accounts/migrations/__init__.py

@@ -1,0 +1,68 @@
+{% extends 'layout.html' %}
+
+{% block title %}Dashboard | One Atack HRMS{% endblock %}
+
+{% block page_content %}
+                <div class="content-card">
+                    <div class="card-header">
+                        <div class="card-icon" style="background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h3 class="card-title">Total Revenue</h3>
+                    </div>
+                    <div class="card-value">$48,574</div>
+                    <p class="card-description">Total revenue this month</p>
+                    <span class="card-trend up">
+                        <i class="bi bi-arrow-up"></i>
+                        12.5%
+                    </span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <div class="card-icon" style="background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3 class="card-title">New Members</h3>
+                    </div>
+                    <div class="card-value">1,284</div>
+                    <p class="card-description">New members joined</p>
+                    <span class="card-trend up">
+                        <i class="bi bi-arrow-up"></i>
+                        8.2%
+                    </span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <div class="card-icon" style="background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%);">
+                            <i class="bi bi-cart"></i>
+                        </div>
+                        <h3 class="card-title">Total Orders</h3>
+                    </div>
+                    <div class="card-value">3,567</div>
+                    <p class="card-description">Orders completed</p>
+                    <span class="card-trend down">
+                        <i class="bi bi-arrow-down"></i>
+                        3.1%
+                    </span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <div class="card-icon" style="background: linear-gradient(135deg, #f97316 0%, #f59e0b 100%);">
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <h3 class="card-title">Satisfaction</h3>
+                    </div>
+                    <div class="card-value">4.8/5</div>
+                    <p class="card-description">Customer satisfaction rate</p>
+                    <span class="card-trend up">
+                        <i class="bi bi-arrow-up"></i>
+                        0.5%
+                    </span>
+                </div>
+{% endblock %}
